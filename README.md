@@ -121,6 +121,32 @@ Experience the application here:
 
 The application is deployed on Render and supports real-time multilingual language detection.
 
+
+
+## System Architecture
+
+The application follows a client-server architecture. The React frontend communicates with the FastAPI backend, which processes the input text and uses the FastText language identification model to predict the language.
+
+```mermaid
+flowchart TD
+    A(["User enters text"]) --> B["React 18 Frontend"]
+    B --> C["FastAPI Backend"]
+    C --> D["Input Validation and Preprocessing"]
+    D --> E["Unicode and Text Analysis"]
+    E --> F["FastText Language Detection Model: lid.176.ftz"]
+    F --> G["Language Prediction and Confidence Scores"]
+    G --> H["JSON Response from FastAPI"]
+    H --> I["React Results Dashboard"]
+    I --> J["Language, Confidence and Analytics"]
+    I --> K["Animated Processing Pipeline"]
+    I --> L["Chart.js Visualizations"]
+
+    style A fill:#2563eb,color:#fff
+    style F fill:#7c3aed,color:#fff
+    style J fill:#059669,color:#fff
+```
+
+
 ## Application Screenshots
 
 ### 1. Application Homepage
@@ -137,9 +163,6 @@ The application is deployed on Render and supports real-time multilingual langua
 ### 4. Real-Time NLP Processing Sequence
 
 ![Real-Time NLP Processing Sequence](assets/screenshots/processing-sequence.png)
-### 3. Analytics Dashboard
-
-![NLP Analytics Dashboard](assets/screenshots/analytics.png)
 
 ---
 
