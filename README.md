@@ -108,3 +108,41 @@ The test suite verifies:
 3. Accurate fastText predictions across all 18 featured languages (English, Kannada, Hindi, Telugu, Tamil, Malayalam, Bengali, Marathi, French, German, Spanish, Italian, Portuguese, Arabic, Russian, Chinese, Japanese, Korean).
 4. Multi-line normalization, short-text warnings, and HTTP 400 rejection for empty/numeric/symbol-only inputs.
 5. Accurate session statistics tracking and cleanup.
+
+
+
+---
+
+## Live Demo
+
+Experience the application here:
+
+**[Launch NLP Language Detection](https://nlp-language-detection-1ba4.onrender.com/)**
+
+The application is deployed on Render and supports real-time multilingual language detection.
+
+## Application Screenshots
+
+### 1. Homepage
+
+![Application Homepage](assets/screenshots/homepage.png)
+
+### 2. English Language Detection
+
+![English Language Detection](assets/screenshots/english-detection.png)
+
+### 3. Analytics Dashboard
+
+![NLP Analytics Dashboard](assets/screenshots/analytics.png)
+
+---
+
+## Technologies Used
+
+- **Programming Language:** Python
+- **Machine Learning:** FastText
+- **Backend:** FastAPI, Uvicorn
+- **Frontend:** React 18, HTML5, CSS3, JavaScript
+- **Visualization:** Chart.js, HTML5 Canvas
+- **Deployment:** Render
+- **Version Control:** Git and GitHub
