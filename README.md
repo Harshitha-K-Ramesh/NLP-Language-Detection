@@ -123,14 +123,20 @@ The application is deployed on Render and supports real-time multilingual langua
 
 ## Application Screenshots
 
-### 1. Homepage
-
+### 1. Application Homepage
 ![Application Homepage](assets/screenshots/homepage.png)
 
 ### 2. Chinese Language Detection
 
-![Chinese Language Detection](assets/screenshots/chinese-detection.png)
+![Chinese Language Detection](assets/screenshots/Chinese-detection.png)
 
+### 3. NLP Analytics Dashboard
+
+![NLP Analytics Dashboard](assets/screenshots/analytics.png)
+
+### 4. Real-Time NLP Processing Sequence
+
+![Real-Time NLP Processing Sequence](assets/screenshots/processing-sequence.png)
 ### 3. Analytics Dashboard
 
 ![NLP Analytics Dashboard](assets/screenshots/analytics.png)
