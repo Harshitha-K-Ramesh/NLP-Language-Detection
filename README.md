@@ -127,9 +127,9 @@ The application is deployed on Render and supports real-time multilingual langua
 
 ![Application Homepage](assets/screenshots/homepage.png)
 
-### 2. English Language Detection
+### 2. Chinese Language Detection
 
-![English Language Detection](assets/screenshots/english-detection.png)
+![Chinese Language Detection](assets/screenshots/chinese-detection.png)
 
 ### 3. Analytics Dashboard
 
